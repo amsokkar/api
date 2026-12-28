@@ -1,2 +1,2 @@
-# Api
-General Examples
+# REST API
+Samples
